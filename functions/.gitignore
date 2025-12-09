@@ -1,0 +1,25 @@
+# Ignorar a chave privada do Firebase Admin
+serviceAccountKey.json
+
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+debug.log
+
+# Ambientes
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Build da functions
+lib/
+dist/
+
+# Arquivos temporários
+.DS_Store

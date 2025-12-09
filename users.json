@@ -1,0 +1,32 @@
+{"users": [
+{
+  "localId": "1NJtWqezMmejbppfxj8S3PxWCzj1",
+  "email": "juliandeabreulol@gmail.com",
+  "emailVerified": true,
+  "displayName": "Julian de Abreu",
+  "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocK2-T-vNNRdhGsrggMwIWItjE7u2Pn54RKo8IydvZegx1OFbgg1=s96-c",
+  "lastSignedInAt": "1762565089464",
+  "createdAt": "1762391184612",
+  "disabled": false,
+  "customAttributes": "{\"admin\":true}",
+  "providerUserInfo": [
+    {
+      "providerId": "google.com",
+      "rawId": "114436906828218356608",
+      "email": "juliandeabreulol@gmail.com",
+      "displayName": "Julian de Abreu",
+      "photoUrl": "https://lh3.googleusercontent.com/a/ACg8ocK2-T-vNNRdhGsrggMwIWItjE7u2Pn54RKo8IydvZegx1OFbgg1=s96-c"
+    }
+  ]
+},
+{
+  "localId": "BjWh4VikGwYkiFTwqThWmi9kLYj2",
+  "email": "julian-tw@hotmail.com",
+  "emailVerified": false,
+  "passwordHash": "Sqnys7XxoAhroPmm4135sILyjw5UGvlwco7VnjaB/oTMqAe+VKszwuqypkqsT3N85mtvsFVpC0UJKi91QsktQA==",
+  "salt": "G6rsxwQtHhXozw==",
+  "createdAt": "1762390007794",
+  "disabled": false,
+  "customAttributes": "{\"admin\":true}",
+  "providerUserInfo": []
+}]}
